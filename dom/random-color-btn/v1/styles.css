@@ -1,0 +1,24 @@
+@layer reset, layout, components, utilities;
+
+@layer reset {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+}
+
+@layer layout {
+  #app {
+    min-height: 100vh;
+    width: 85dvw;
+    margin: auto;
+    border: 0.2rem solid black;
+  }
+}
+
+@layer components {
+}
+
+@layer utilities {
+}
